@@ -1,0 +1,1393 @@
+fileFormatVersion: 2
+guid: c29cbe9b4476a8d43bb804c0c79b5aef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3976897278658749729
+    second: AdventureBellyLaugh_0
+  - first:
+      213: 9031005769765656318
+    second: AdventureBellyLaugh_1
+  - first:
+      213: 6986737939741463450
+    second: AdventureBellyLaugh_2
+  - first:
+      213: 4691184340523270980
+    second: AdventureBellyLaugh_3
+  - first:
+      213: -3401325964954885754
+    second: AdventureBellyLaugh_4
+  - first:
+      213: -5571181715168696525
+    second: AdventureBellyLaugh_5
+  - first:
+      213: 3396091049133918758
+    second: AdventureBellyLaugh_6
+  - first:
+      213: 3641358690475018682
+    second: AdventureBellyLaugh_7
+  - first:
+      213: -8742669142663580960
+    second: AdventureBellyLaugh_8
+  - first:
+      213: 1323455826593424992
+    second: AdventureBellyLaugh_9
+  - first:
+      213: 5909414144861894522
+    second: AdventureBellyLaugh_10
+  - first:
+      213: -8894093537011709750
+    second: AdventureBellyLaugh_11
+  - first:
+      213: -5372039742533743914
+    second: AdventureBellyLaugh_12
+  - first:
+      213: 6448171034924302595
+    second: AdventureBellyLaugh_13
+  - first:
+      213: 7983713282005002862
+    second: AdventureBellyLaugh_14
+  - first:
+      213: 2501870767148321639
+    second: AdventureBellyLaugh_15
+  - first:
+      213: 6875410153907662559
+    second: AdventureBellyLaugh_16
+  - first:
+      213: 7093631794084850917
+    second: AdventureBellyLaugh_17
+  - first:
+      213: 8156827789678876081
+    second: AdventureBellyLaugh_18
+  - first:
+      213: 3432522553538931964
+    second: AdventureBellyLaugh_19
+  - first:
+      213: -4707825085311902067
+    second: AdventureBellyLaugh_20
+  - first:
+      213: 2185550399496319195
+    second: AdventureBellyLaugh_21
+  - first:
+      213: 5609617417633010554
+    second: AdventureBellyLaugh_22
+  - first:
+      213: -1568955356090814229
+    second: AdventureBellyLaugh_23
+  - first:
+      213: 6478291044962443342
+    second: AdventureBellyLaugh_24
+  - first:
+      213: 7862891061745106508
+    second: AdventureBellyLaugh_25
+  - first:
+      213: 7382165403516836705
+    second: AdventureBellyLaugh_26
+  - first:
+      213: -8874950285318649304
+    second: AdventureBellyLaugh_27
+  - first:
+      213: 387825527812135831
+    second: AdventureBellyLaugh_28
+  - first:
+      213: -5433825010843011471
+    second: AdventureBellyLaugh_29
+  - first:
+      213: 1916018303744890613
+    second: AdventureBellyLaugh_30
+  - first:
+      213: -8266156249850174552
+    second: AdventureBellyLaugh_31
+  - first:
+      213: -7034001137249943099
+    second: AdventureBellyLaugh_32
+  - first:
+      213: -6748218425830473299
+    second: AdventureBellyLaugh_33
+  - first:
+      213: -4001517398007498198
+    second: AdventureBellyLaugh_34
+  - first:
+      213: -7563017853339572934
+    second: AdventureBellyLaugh_35
+  - first:
+      213: -1180393892882300920
+    second: AdventureBellyLaugh_36
+  - first:
+      213: 7886460863033471216
+    second: AdventureBellyLaugh_37
+  - first:
+      213: -1105316259178989344
+    second: AdventureBellyLaugh_38
+  - first:
+      213: 6100414094756411174
+    second: AdventureBellyLaugh_39
+  - first:
+      213: 2657806193399676400
+    second: AdventureBellyLaugh_40
+  - first:
+      213: 8798961811479863303
+    second: AdventureBellyLaugh_41
+  - first:
+      213: -2239042022136118320
+    second: AdventureBellyLaugh_42
+  - first:
+      213: 3439732086975841555
+    second: AdventureBellyLaugh_43
+  - first:
+      213: -1069314377118147387
+    second: AdventureBellyLaugh_44
+  - first:
+      213: -27692555004407603
+    second: AdventureBellyLaugh_45
+  - first:
+      213: 4810202693128182629
+    second: AdventureBellyLaugh_46
+  - first:
+      213: 1116197080524957126
+    second: AdventureBellyLaugh_47
+  - first:
+      213: -7516336713643912298
+    second: AdventureBellyLaugh_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 671
+        width: 337
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1252ca22107c03730800000000000000
+      internalID: 3976897278658749729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 749
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6926736e3945d70800000000000000
+      internalID: 9031005769765656318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 693
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93d80d8321e5f060800000000000000
+      internalID: 6986737939741463450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 737
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443c3c08d4f6a1140800000000000000
+      internalID: 4691184340523270980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_4
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 771
+        width: 55
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6812d8d4e001cc0d0800000000000000
+      internalID: -3401325964954885754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_5
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 681
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337e7385fbf2fa2b0800000000000000
+      internalID: -5571181715168696525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_6
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 767
+        width: 75
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ac280e0d6512f20800000000000000
+      internalID: 3396091049133918758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_7
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 765
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab98b8daf64b88230800000000000000
+      internalID: 3641358690475018682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_8
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 727
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2b4c24cbccba680800000000000000
+      internalID: -8742669142663580960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_9
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 671
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066a504ff0cdd5210800000000000000
+      internalID: 1323455826593424992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_10
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 749
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a777927fad4720250800000000000000
+      internalID: 5909414144861894522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_11
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 665
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8c15f0d05d19480800000000000000
+      internalID: -8894093537011709750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_12
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 672
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dacef2015ea275b0800000000000000
+      internalID: -5372039742533743914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_13
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 685
+        width: 169
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30140a374618c7950800000000000000
+      internalID: 6448171034924302595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_14
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 707
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ae9723ee8dbce60800000000000000
+      internalID: 7983713282005002862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_15
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 783
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b4fcd053e68b220800000000000000
+      internalID: 2501870767148321639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_16
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 719
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdea7c48b1d5a6f50800000000000000
+      internalID: 6875410153907662559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_17
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 751
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec28d57884a17260800000000000000
+      internalID: 7093631794084850917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_18
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 751
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b518d178afd23170800000000000000
+      internalID: 8156827789678876081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_19
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 540
+        width: 505
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc643f7315c2af20800000000000000
+      internalID: 3432522553538931964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_20
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 879
+        width: 53
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e9f4d27027aaeb0800000000000000
+      internalID: -4707825085311902067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_21
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 785
+        width: 329
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0f0b04282a45e10800000000000000
+      internalID: 2185550399496319195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_22
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 916
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a731cdff15d59dd40800000000000000
+      internalID: 5609617417633010554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_23
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 877
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0b2c39a63f93ae0800000000000000
+      internalID: -1568955356090814229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_24
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 863
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40a496c16387e950800000000000000
+      internalID: 6478291044962443342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_25
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 861
+        width: 57
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e39e2e2c99e1d60800000000000000
+      internalID: 7862891061745106508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_26
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 833
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b9cc57258b27660800000000000000
+      internalID: 7382165403516836705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_27
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 813
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a845cacb7d5d480800000000000000
+      internalID: -8874950285318649304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_28
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 327
+        width: 541
+        height: 677
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b12144345d16500800000000000000
+      internalID: 387825527812135831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_29
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 799
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176b11931fc2794b0800000000000000
+      internalID: -5433825010843011471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_30
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 677
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f65cd9ee70179a10800000000000000
+      internalID: 1916018303744890613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_31
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 505
+        width: 452
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a32ecdcfa6b84d80800000000000000
+      internalID: -8266156249850174552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_32
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 563
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c10680cb35326e90800000000000000
+      internalID: -7034001137249943099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_33
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 519
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da101a568138952a0800000000000000
+      internalID: -6748218425830473299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_34
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 27
+        width: 507
+        height: 495
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ab731a021c778c0800000000000000
+      internalID: -4001517398007498198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_35
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 480
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35e1cd3553ca0790800000000000000
+      internalID: -7563017853339572934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_36
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 481
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800c5b722066e9fe0800000000000000
+      internalID: -1180393892882300920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_37
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 489
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f07124ee56527d60800000000000000
+      internalID: 7886460863033471216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_38
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 445
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e83c2fe7b029a0f0800000000000000
+      internalID: -1105316259178989344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_39
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 454
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627fdbc3c4609a450800000000000000
+      internalID: 6100414094756411174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_40
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 0
+        width: 495
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdbb67b6ac62e420800000000000000
+      internalID: 2657806193399676400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 505
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7002c7d06213c1a70800000000000000
+      internalID: 8798961811479863303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_42
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 399
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d38761d4235de0e0800000000000000
+      internalID: -2239042022136118320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_43
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 431
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31545becb126cbf20800000000000000
+      internalID: 3439732086975841555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_44
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 435
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc97ae4d380921f0800000000000000
+      internalID: -1069314377118147387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_45
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 383
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc01a0894cd9d9ff0800000000000000
+      internalID: -27692555004407603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_46
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 413
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b58852dd541c240800000000000000
+      internalID: 4810202693128182629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_47
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 401
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5a404b4578d7f00800000000000000
+      internalID: 1116197080524957126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AdventureBellyLaugh_48
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 211
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693170b059b90b790800000000000000
+      internalID: -7516336713643912298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AdventureBellyLaugh_0: 3976897278658749729
+      AdventureBellyLaugh_1: 9031005769765656318
+      AdventureBellyLaugh_10: 5909414144861894522
+      AdventureBellyLaugh_11: -8894093537011709750
+      AdventureBellyLaugh_12: -5372039742533743914
+      AdventureBellyLaugh_13: 6448171034924302595
+      AdventureBellyLaugh_14: 7983713282005002862
+      AdventureBellyLaugh_15: 2501870767148321639
+      AdventureBellyLaugh_16: 6875410153907662559
+      AdventureBellyLaugh_17: 7093631794084850917
+      AdventureBellyLaugh_18: 8156827789678876081
+      AdventureBellyLaugh_19: 3432522553538931964
+      AdventureBellyLaugh_2: 6986737939741463450
+      AdventureBellyLaugh_20: -4707825085311902067
+      AdventureBellyLaugh_21: 2185550399496319195
+      AdventureBellyLaugh_22: 5609617417633010554
+      AdventureBellyLaugh_23: -1568955356090814229
+      AdventureBellyLaugh_24: 6478291044962443342
+      AdventureBellyLaugh_25: 7862891061745106508
+      AdventureBellyLaugh_26: 7382165403516836705
+      AdventureBellyLaugh_27: -8874950285318649304
+      AdventureBellyLaugh_28: 387825527812135831
+      AdventureBellyLaugh_29: -5433825010843011471
+      AdventureBellyLaugh_3: 4691184340523270980
+      AdventureBellyLaugh_30: 1916018303744890613
+      AdventureBellyLaugh_31: -8266156249850174552
+      AdventureBellyLaugh_32: -7034001137249943099
+      AdventureBellyLaugh_33: -6748218425830473299
+      AdventureBellyLaugh_34: -4001517398007498198
+      AdventureBellyLaugh_35: -7563017853339572934
+      AdventureBellyLaugh_36: -1180393892882300920
+      AdventureBellyLaugh_37: 7886460863033471216
+      AdventureBellyLaugh_38: -1105316259178989344
+      AdventureBellyLaugh_39: 6100414094756411174
+      AdventureBellyLaugh_4: -3401325964954885754
+      AdventureBellyLaugh_40: 2657806193399676400
+      AdventureBellyLaugh_41: 8798961811479863303
+      AdventureBellyLaugh_42: -2239042022136118320
+      AdventureBellyLaugh_43: 3439732086975841555
+      AdventureBellyLaugh_44: -1069314377118147387
+      AdventureBellyLaugh_45: -27692555004407603
+      AdventureBellyLaugh_46: 4810202693128182629
+      AdventureBellyLaugh_47: 1116197080524957126
+      AdventureBellyLaugh_48: -7516336713643912298
+      AdventureBellyLaugh_5: -5571181715168696525
+      AdventureBellyLaugh_6: 3396091049133918758
+      AdventureBellyLaugh_7: 3641358690475018682
+      AdventureBellyLaugh_8: -8742669142663580960
+      AdventureBellyLaugh_9: 1323455826593424992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

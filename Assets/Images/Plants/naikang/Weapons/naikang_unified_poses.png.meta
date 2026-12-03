@@ -1,0 +1,665 @@
+fileFormatVersion: 2
+guid: 8d5d774365935c54ba85ec625657cdbf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4981047336300621175
+    second: naikang_unified_poses_0
+  - first:
+      213: 4181475811735157
+    second: naikang_unified_poses_1
+  - first:
+      213: -2218704296927853987
+    second: naikang_unified_poses_2
+  - first:
+      213: 7721705001316402182
+    second: naikang_unified_poses_3
+  - first:
+      213: 5987551936027092480
+    second: naikang_unified_poses_4
+  - first:
+      213: -6928163757567931052
+    second: naikang_unified_poses_5
+  - first:
+      213: 4942657881058403618
+    second: naikang_unified_poses_6
+  - first:
+      213: 5837900621015086478
+    second: naikang_unified_poses_7
+  - first:
+      213: -3255168446607157767
+    second: naikang_unified_poses_8
+  - first:
+      213: 9036186800373689520
+    second: naikang_unified_poses_9
+  - first:
+      213: -3576546523421935548
+    second: naikang_unified_poses_10
+  - first:
+      213: 3662212030545929263
+    second: naikang_unified_poses_11
+  - first:
+      213: 7811342136655973709
+    second: naikang_unified_poses_12
+  - first:
+      213: 2919690806217216592
+    second: naikang_unified_poses_13
+  - first:
+      213: -5763901435370505757
+    second: naikang_unified_poses_14
+  - first:
+      213: -6605026258613942455
+    second: naikang_unified_poses_15
+  - first:
+      213: -2215862793420769150
+    second: naikang_unified_poses_16
+  - first:
+      213: -4611140421100957730
+    second: naikang_unified_poses_17
+  - first:
+      213: -5229279556231879498
+    second: naikang_unified_poses_18
+  - first:
+      213: 7400670388583875295
+    second: naikang_unified_poses_19
+  - first:
+      213: 1265829965806155362
+    second: naikang_unified_poses_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 360
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LaserStart
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 325
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3723077, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f875e131af1a80d49b491617c0d7d4a1
+      internalID: 1286358816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LaserLower
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 0
+        width: 505
+        height: 357
+      alignment: 9
+      pivot: {x: 0.24356435, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c515dfe539b55646b922b177d58729d
+      internalID: 1147823686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LaserReady
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 0
+        width: 512
+        height: 357
+      alignment: 9
+      pivot: {x: 0.24804688, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0afaed68785e38942a70195d95b42451
+      internalID: 455517788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LaserRecoil
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 487
+        height: 357
+      alignment: 9
+      pivot: {x: 0.25462013, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b1c43268bf402b45892f04df06f509a
+      internalID: 519220288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScatterLower
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 363
+        width: 275
+        height: 357
+      alignment: 9
+      pivot: {x: 0.44, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31019cdf9117aa14c8f8f19d2915b18c
+      internalID: -534004544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScatterReady
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 363
+        width: 270
+        height: 357
+      alignment: 9
+      pivot: {x: 0.44814816, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dc2fdb46005e394a9b1e9bce3ce4d4f
+      internalID: 29886597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScatterRecoil
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 363
+        width: 266
+        height: 357
+      alignment: 9
+      pivot: {x: 0.4548872, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a9584be682821149ac675192d987397
+      internalID: -387069342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScatterRecover
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 363
+        width: 282
+        height: 357
+      alignment: 9
+      pivot: {x: 0.429078, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64d55aebd2a782344938a2eab0b12ce3
+      internalID: -249215044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StaffGuard
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 363
+        width: 374
+        height: 357
+      alignment: 9
+      pivot: {x: 0.4090909, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0617311663e64694abaaf29d644ebc3a
+      internalID: 1741601618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StaffDraw
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 363
+        width: 273
+        height: 357
+      alignment: 9
+      pivot: {x: 0.52747256, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c8cb4023c7752d40af02c872f063e91
+      internalID: -408357293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StaffWindup
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 726
+        width: 256
+        height: 357
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15d2217cff47f3e4a8775a4831df5d8d
+      internalID: 1912600227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StaffStrike
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 726
+        width: 396
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3459596, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9755bb5f9b7497442ac36ff9f433ee17
+      internalID: 677936697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StaffFollow
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 726
+        width: 386
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3134715, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c746adc4ed8574384af5a7f2f93ddd
+      internalID: -1698706052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DartLift
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 726
+        width: 257
+        height: 357
+      alignment: 9
+      pivot: {x: 0.48638132, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2116aeb69a4757b46ba018e96a07a0d0
+      internalID: 1163891259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DartReady
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 726
+        width: 275
+        height: 357
+      alignment: 9
+      pivot: {x: 0.44727272, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28edf43bffe862b4ab861f45ed78564d
+      internalID: 1172304129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DartWindup
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 726
+        width: 261
+        height: 357
+      alignment: 9
+      pivot: {x: 0.4827586, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b1c0f897f0d7c045b3f85064dcca55c
+      internalID: -837586476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DartRelease
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1089
+        width: 316
+        height: 357
+      alignment: 9
+      pivot: {x: 0.3892405, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa6e365eeb8f2174fb472cc57d4f4ea5
+      internalID: 587944928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DartFollow
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1089
+        width: 309
+        height: 357
+      alignment: 9
+      pivot: {x: 0.394822, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e40fd267e11bf349b12b03686f406ed
+      internalID: 332873215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RifleDrawing
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 1089
+        width: 285
+        height: 357
+      alignment: 9
+      pivot: {x: 0.4245614, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52bfd950bc78c534c8102409df762ce5
+      internalID: -240033365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RifleReady
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1089
+        width: 300
+        height: 357
+      alignment: 9
+      pivot: {x: 0.40333334, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 060ea23e856ed364ba694bb57d51c4c5
+      internalID: -1619312640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naikang
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 1089
+        width: 274
+        height: 357
+      alignment: 9
+      pivot: {x: 0.47445256, y: 0.01120448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c97be572f567c049a3defbdfb71baa9
+      internalID: -629633817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f4ba4b19d66b1b147b4cb551910af638
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DartFollow: 332873215
+      DartLift: 1163891259
+      DartReady: 1172304129
+      DartRelease: 587944928
+      DartWindup: -837586476
+      LaserLower: 1147823686
+      LaserReady: 455517788
+      LaserRecoil: 519220288
+      LaserStart: 1286358816
+      RifleDrawing: -240033365
+      RifleReady: -1619312640
+      ScatterLower: -534004544
+      ScatterReady: 29886597
+      ScatterRecoil: -387069342
+      ScatterRecover: -249215044
+      StaffDraw: -408357293
+      StaffFollow: -1698706052
+      StaffGuard: 1741601618
+      StaffStrike: 677936697
+      StaffWindup: 1912600227
+      naikang: -629633817
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

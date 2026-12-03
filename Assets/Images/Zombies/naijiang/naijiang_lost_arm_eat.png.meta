@@ -1,0 +1,380 @@
+fileFormatVersion: 2
+guid: 582502057276f2e45a418e02ea3db7c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2771269536448932758
+    second: naijiang_lost_arm_eat_0
+  - first:
+      213: 6658768823778762526
+    second: naijiang_lost_arm_eat_1
+  - first:
+      213: 2210122936960689784
+    second: naijiang_lost_arm_eat_2
+  - first:
+      213: -7974402081339225020
+    second: naijiang_lost_arm_eat_3
+  - first:
+      213: 1895526818164524094
+    second: naijiang_lost_arm_eat_4
+  - first:
+      213: 404191546535664414
+    second: naijiang_lost_arm_eat_5
+  - first:
+      213: -8926462112088664771
+    second: naijiang_lost_arm_eat_6
+  - first:
+      213: 7057238569379434674
+    second: naijiang_lost_arm_eat_7
+  - first:
+      213: 8971099377284434246
+    second: naijiang_lost_arm_eat_8
+  - first:
+      213: 1847267813535913559
+    second: naijiang_lost_arm_eat_9
+  - first:
+      213: -8243755765417205726
+    second: naijiang_lost_arm_eat_10
+  - first:
+      213: -7367595053333676809
+    second: naijiang_lost_arm_eat_11
+  - first:
+      213: -160444576433660911
+    second: naijiang_lost_arm_eat_12
+  - first:
+      213: -5573117299380721380
+    second: naijiang_lost_arm_eat_13
+  - first:
+      213: 9107648094492185957
+    second: naijiang_lost_arm_eat_14
+  - first:
+      213: -8450906256746586406
+    second: naijiang_lost_arm_eat_15
+  - first:
+      213: -5476350322299239809
+    second: naijiang_lost_arm_eat_16
+  - first:
+      213: -4518199966319337496
+    second: naijiang_lost_arm_eat_17
+  - first:
+      213: -4264324603579081533
+    second: naijiang_lost_arm_eat_18
+  - first:
+      213: -426213352476473191
+    second: naijiang_lost_arm_eat_19
+  - first:
+      213: -940374007067241144
+    second: naijiang_lost_arm_eat_20
+  - first:
+      213: -6952243275108827523
+    second: naijiang_lost_arm_eat_21
+  - first:
+      213: -3272105725722827503
+    second: naijiang_lost_arm_eat_22
+  - first:
+      213: 1618768860877391038
+    second: naijiang_lost_arm_eat_23
+  - first:
+      213: -843101572607857896
+    second: naijiang_lost_arm_eat_24
+  - first:
+      213: 6355876687593632399
+    second: naijiang_lost_arm_eat_25
+  - first:
+      213: 1061754238183822379
+    second: naijiang_lost_arm_eat_26
+  - first:
+      213: 5825656990910907613
+    second: naijiang_lost_arm_eat_27
+  - first:
+      213: -7595702603276226293
+    second: naijiang_lost_arm_eat_28
+  - first:
+      213: 8796419134309800774
+    second: naijiang_lost_arm_eat_29
+  - first:
+      213: 3758253424649269645
+    second: naijiang_lost_arm_eat_30
+  - first:
+      213: -3105700092114135172
+    second: naijiang_lost_arm_eat_31
+  - first:
+      213: 1650226489790564500
+    second: naijiang_lost_arm_eat_32
+  - first:
+      213: -1223549021361059011
+    second: naijiang_lost_arm_eat_33
+  - first:
+      213: -554685795601651538
+    second: naijiang_lost_arm_eat_34
+  - first:
+      213: -8374624164711795189
+    second: naijiang_lost_arm_eat_35
+  - first:
+      213: 4330935236362190343
+    second: naijiang_lost_arm_eat_36
+  - first:
+      213: 1299069352979744152
+    second: naijiang_lost_arm_eat_37
+  - first:
+      213: 8264542490340182009
+    second: naijiang_lost_arm_eat_38
+  - first:
+      213: -567745330740286686
+    second: naijiang_lost_arm_eat_39
+  - first:
+      213: 3372087221975346094
+    second: naijiang_lost_arm_eat_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 220
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: naijiang_lost_arm_eat_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5371094, y: 0.5595703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41b915fb979bcf94eb41e2f27c2a145e
+      internalID: -1352800900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naijiang_lost_arm_eat_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.56152344}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8b90517584fbe8448d129060f291aa3
+      internalID: -923525208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naijiang_lost_arm_eat_03
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.5595703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d150dfdfb808f54429f0e22d2934a4f4
+      internalID: -1045527062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naijiang_lost_arm_eat_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.54296875, y: 0.5576172}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c8a49fee0e5f3946804c702a706cd1e
+      internalID: 2005687476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naijiang_lost_arm_eat_05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5058594, y: 0.5595703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f81efecf6853b46bb10e5d0cfcf924
+      internalID: 355693682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naijiang_lost_arm_eat_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.5595703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4299b9ab86237d247916f768ad74f1bf
+      internalID: -1707670011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b0f4d9f238095b943803eaf2637b2387
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      naijiang_lost_arm_eat_01: -1352800900
+      naijiang_lost_arm_eat_02: -923525208
+      naijiang_lost_arm_eat_03: -1045527062
+      naijiang_lost_arm_eat_04: 2005687476
+      naijiang_lost_arm_eat_05: 355693682
+      naijiang_lost_arm_eat_06: -1707670011
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,462 @@
+fileFormatVersion: 2
+guid: 1fe75e97760eb8c46902a12889dd21ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6956446978243118677
+    second: naifen_parts_0
+  - first:
+      213: -6945894277457311168
+    second: naifen_parts_1
+  - first:
+      213: 961862190717505520
+    second: naifen_parts_2
+  - first:
+      213: -6361308958723760858
+    second: naifen_parts_3
+  - first:
+      213: 7674017418963242240
+    second: naifen_parts_4
+  - first:
+      213: -4687321756183489228
+    second: naifen_parts_5
+  - first:
+      213: 7358858141547390237
+    second: naifen_parts_6
+  - first:
+      213: -371244908606731739
+    second: naifen_parts_7
+  - first:
+      213: -6472233004768951490
+    second: naifen_parts_8
+  - first:
+      213: -9065763631992520274
+    second: naifen_parts_9
+  - first:
+      213: -7687960055206194424
+    second: naifen_parts_10
+  - first:
+      213: 6389780529848973895
+    second: naifen_parts_11
+  - first:
+      213: -6580520979725620263
+    second: naifen_parts_12
+  - first:
+      213: 8331555324652191936
+    second: naifen_parts_13
+  - first:
+      213: -4926159712296818096
+    second: naifen_parts_14
+  - first:
+      213: -3429547567095795713
+    second: naifen_parts_15
+  - first:
+      213: 1513937874712274714
+    second: naifen_parts_16
+  - first:
+      213: -6848218701968951169
+    second: naifen_parts_17
+  - first:
+      213: -82254323157896906
+    second: naifen_parts_18
+  - first:
+      213: 401871214997910426
+    second: naifen_parts_19
+  - first:
+      213: 8071569349135465102
+    second: naifen_parts_20
+  - first:
+      213: 3829250943937833619
+    second: naifen_parts_21
+  - first:
+      213: -3977722865071771573
+    second: naifen_parts_22
+  - first:
+      213: 3466023250401336803
+    second: naifen_parts_23
+  - first:
+      213: -4685426833960731466
+    second: naifen_parts_24
+  - first:
+      213: -2557014239261191376
+    second: naifen_parts_25
+  - first:
+      213: -2878585414791418838
+    second: naifen_parts_26
+  - first:
+      213: -4872834301864010882
+    second: naifen_parts_27
+  - first:
+      213: -5435230115426029716
+    second: naifen_parts_28
+  - first:
+      213: 3362211963391579391
+    second: naifen_parts_29
+  - first:
+      213: 3101539453577849140
+    second: naifen_parts_30
+  - first:
+      213: 4752446770339448788
+    second: naifen_parts_31
+  - first:
+      213: -2545018505584785012
+    second: naifen_parts_32
+  - first:
+      213: 1205570931540211364
+    second: naifen_parts_33
+  - first:
+      213: 1432197020989387165
+    second: naifen_parts_34
+  - first:
+      213: 2777645902546091132
+    second: naifen_parts_35
+  - first:
+      213: -1827644562404145098
+    second: naifen_parts_36
+  - first:
+      213: -9044981699246086641
+    second: naifen_parts_37
+  - first:
+      213: 39714152433904584
+    second: naifen_parts_38
+  - first:
+      213: 7535461231303184300
+    second: naifen_parts_39
+  - first:
+      213: -7349703555581374006
+    second: naifen_parts_40
+  - first:
+      213: 7140560676756645475
+    second: naifen_parts_41
+  - first:
+      213: 4164109107234337363
+    second: naifen_parts_42
+  - first:
+      213: 1387438156892819446
+    second: naifen_parts_43
+  - first:
+      213: -6896621238690287423
+    second: naifen_parts_44
+  - first:
+      213: -3199169939486133490
+    second: naifen_parts_45
+  - first:
+      213: 347481714688147266
+    second: naifen_parts_46
+  - first:
+      213: 8982471172105415920
+    second: naifen_parts_47
+  - first:
+      213: -7236212630051562377
+    second: naifen_parts_48
+  - first:
+      213: -8410772165320350382
+    second: naifen_parts_49
+  - first:
+      213: -6858254438742346407
+    second: naifen_parts_50
+  - first:
+      213: -3703719899656136950
+    second: naifen_parts_51
+  - first:
+      213: 2188955271364229909
+    second: naifen_parts_52
+  - first:
+      213: 5892275014619134604
+    second: naifen_parts_53
+  - first:
+      213: -1038104818179662372
+    second: naifen_parts_54
+  - first:
+      213: -3305678789552797758
+    second: naifen_parts_55
+  - first:
+      213: -8766066660901287489
+    second: naifen_parts_56
+  - first:
+      213: -3046970227267458421
+    second: naifen_parts_57
+  - first:
+      213: 6639089243160302447
+    second: naifen_parts_58
+  - first:
+      213: 286158113666176932
+    second: naifen_parts_59
+  - first:
+      213: -8782081861447941643
+    second: naifen_parts_60
+  - first:
+      213: 6707415635900825559
+    second: naifen_parts_61
+  - first:
+      213: 8866028684741951687
+    second: naifen_parts_62
+  - first:
+      213: 41881961729890313
+    second: naifen_parts_63
+  - first:
+      213: 7844166235072213609
+    second: naifen_parts_64
+  - first:
+      213: -7834085875176731560
+    second: naifen_parts_65
+  - first:
+      213: -7355470941558442365
+    second: naifen_parts_66
+  - first:
+      213: -4811922550150769260
+    second: naifen_parts_67
+  - first:
+      213: -1102043180176743158
+    second: naifen_parts_68
+  - first:
+      213: 9107274030542544316
+    second: naifen_parts_69
+  - first:
+      213: -68873936361359253
+    second: naifen_parts_70
+  - first:
+      213: 481004873302202274
+    second: naifen_parts_71
+  - first:
+      213: -8112413852670499637
+    second: naifen_parts_72
+  - first:
+      213: -1113045369027044737
+    second: naifen_parts_73
+  - first:
+      213: -3162957822641418933
+    second: naifen_parts_74
+  - first:
+      213: -7528471412515387624
+    second: naifen_parts_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 590
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: naifen_body
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2
+        width: 671
+        height: 1004
+      alignment: 9
+      pivot: {x: 0.53, y: 0.053}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 537dc88a25678014fbe26e9b943daaec
+      internalID: -87541871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naifen_upper_arm
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 563
+        width: 187
+        height: 386
+      alignment: 9
+      pivot: {x: 0.53, y: 0.83}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91d0f8050a539854f94f30b06ca6fda0
+      internalID: 688208096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naifen_forearm
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 578
+        width: 155
+        height: 351
+      alignment: 9
+      pivot: {x: 0.53, y: 0.84}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28e0c61358b679743b8ff615b914faf9
+      internalID: -1381034565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naifen_fist
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 148
+        width: 196
+        height: 249
+      alignment: 9
+      pivot: {x: 0.61, y: 0.86}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 292533675ff912b4485a218ea13a478b
+      internalID: -273979215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naifen_leg
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 44
+        width: 266
+        height: 476
+      alignment: 9
+      pivot: {x: 0.62, y: 0.87}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b3aa7aedc7a0340ab114fec87cb643
+      internalID: 1776552736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 057b57850f0fb604e8dd5c86b549aab7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      naifen_body: -87541871
+      naifen_fist: -273979215
+      naifen_forearm: -1381034565
+      naifen_leg: 1776552736
+      naifen_upper_arm: 688208096
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

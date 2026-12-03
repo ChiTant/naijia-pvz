@@ -1,0 +1,452 @@
+fileFormatVersion: 2
+guid: 305037a9246b8a54ab2dbaed3e57b457
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7907008328309574625
+    second: naijiang_eat_0
+  - first:
+      213: -4162802643770439468
+    second: naijiang_eat_1
+  - first:
+      213: 5911027123462157616
+    second: naijiang_eat_2
+  - first:
+      213: 6630659437534243691
+    second: naijiang_eat_3
+  - first:
+      213: -8843109064426128561
+    second: naijiang_eat_4
+  - first:
+      213: -4786196624289483718
+    second: naijiang_eat_5
+  - first:
+      213: 2190798717985390525
+    second: naijiang_eat_6
+  - first:
+      213: -2096365303098658502
+    second: naijiang_eat_7
+  - first:
+      213: -6694563927671698343
+    second: naijiang_eat_8
+  - first:
+      213: -1399659012012667175
+    second: naijiang_eat_9
+  - first:
+      213: -4343362126767765912
+    second: naijiang_eat_10
+  - first:
+      213: -2962982688222553089
+    second: naijiang_eat_11
+  - first:
+      213: 6499800993616922491
+    second: naijiang_eat_12
+  - first:
+      213: 1229156323740682023
+    second: naijiang_eat_13
+  - first:
+      213: -7317583307989522398
+    second: naijiang_eat_14
+  - first:
+      213: -7777261719289366883
+    second: naijiang_eat_15
+  - first:
+      213: -3796418348001321341
+    second: naijiang_eat_16
+  - first:
+      213: 159297584964812502
+    second: naijiang_eat_17
+  - first:
+      213: -8989475468145126634
+    second: naijiang_eat_18
+  - first:
+      213: -1376296153404523784
+    second: naijiang_eat_19
+  - first:
+      213: -8908918561339840626
+    second: naijiang_eat_20
+  - first:
+      213: 2108832265011923261
+    second: naijiang_eat_21
+  - first:
+      213: 3010344276121293321
+    second: naijiang_eat_22
+  - first:
+      213: 4219377669279341137
+    second: naijiang_eat_23
+  - first:
+      213: 7390967541926380683
+    second: naijiang_eat_24
+  - first:
+      213: -4837871375856811598
+    second: naijiang_eat_25
+  - first:
+      213: -8690611078783519251
+    second: naijiang_eat_26
+  - first:
+      213: -5907059504694156024
+    second: naijiang_eat_27
+  - first:
+      213: -7145330310726036867
+    second: naijiang_eat_28
+  - first:
+      213: 3875344383086618608
+    second: naijiang_eat_29
+  - first:
+      213: 8326085772653506525
+    second: naijiang_eat_30
+  - first:
+      213: -5714190731560933883
+    second: naijiang_eat_31
+  - first:
+      213: 2778760157460482206
+    second: naijiang_eat_32
+  - first:
+      213: 727652886436012439
+    second: naijiang_eat_33
+  - first:
+      213: -3933582435543031777
+    second: naijiang_eat_34
+  - first:
+      213: -7434838336935054372
+    second: naijiang_eat_35
+  - first:
+      213: -1198362977048836896
+    second: naijiang_eat_36
+  - first:
+      213: -1801339222418253974
+    second: naijiang_eat_37
+  - first:
+      213: -1063888028069186869
+    second: naijiang_eat_38
+  - first:
+      213: -7366277270372964946
+    second: naijiang_eat_39
+  - first:
+      213: -1817547540579027983
+    second: naijiang_eat_40
+  - first:
+      213: 6520079444019035657
+    second: naijiang_eat_41
+  - first:
+      213: 5181385345459756544
+    second: naijiang_eat_42
+  - first:
+      213: 4819731227408973078
+    second: naijiang_eat_43
+  - first:
+      213: 1315239319187211752
+    second: naijiang_eat_44
+  - first:
+      213: 8256182214861435608
+    second: naijiang_eat_45
+  - first:
+      213: -4044600740940274187
+    second: naijiang_eat_46
+  - first:
+      213: 3785857598117017453
+    second: naijiang_eat_47
+  - first:
+      213: 3159577130157818638
+    second: naijiang_eat_48
+  - first:
+      213: -8809262666287359206
+    second: naijiang_eat_49
+  - first:
+      213: 1211991785938969888
+    second: naijiang_eat_50
+  - first:
+      213: 1113881571360284370
+    second: naijiang_eat_51
+  - first:
+      213: -8794495444270380854
+    second: naijiang_eat_52
+  - first:
+      213: 8389816518486021821
+    second: naijiang_eat_53
+  - first:
+      213: -2051454052435065829
+    second: naijiang_eat_54
+  - first:
+      213: 2954232105301677697
+    second: naijiang_eat_55
+  - first:
+      213: 4622625519132572124
+    second: naijiang_eat_56
+  - first:
+      213: 6629859446934309620
+    second: naijiang_eat_57
+  - first:
+      213: 3112509681030118060
+    second: naijiang_eat_58
+  - first:
+      213: 3384830200645924925
+    second: naijiang_eat_59
+  - first:
+      213: 7158699986242883458
+    second: naijiang_eat_60
+  - first:
+      213: 7039932411674876151
+    second: naijiang_eat_61
+  - first:
+      213: -6595132786313801838
+    second: naijiang_eat_62
+  - first:
+      213: -7378086916871354733
+    second: naijiang_eat_63
+  - first:
+      213: -7914688639424790427
+    second: naijiang_eat_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 220
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: naijiang_eat_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5371094, y: 0.56347656}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c00a6a92593bd5408276b4e30ec6a7c
+      internalID: 381366347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naijiang_eat_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5019531, y: 0.56152344}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5bbac0400699e343862402b35780a9b
+      internalID: 1307620355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naijiang_eat_03
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5097656, y: 0.56152344}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b016a18d037e6ce42a9ba9e2445328f1
+      internalID: -1623779303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naijiang_eat_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.54296875, y: 0.5595703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6292b2ee0ef7d604bbf82ae83b0c3888
+      internalID: 2032916122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naijiang_eat_05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5058594, y: 0.5595703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7deaf72ab5207ce45bfcb42512142afb
+      internalID: 1110689952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naijiang_eat_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.51171875, y: 0.5595703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2296ea1e68fab543a02aa13abdacae6
+      internalID: -1513996283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2c05e0845fba5554da00e23b5bd05cd3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      naijiang_eat_01: 381366347
+      naijiang_eat_02: 1307620355
+      naijiang_eat_03: -1623779303
+      naijiang_eat_04: 2032916122
+      naijiang_eat_05: 1110689952
+      naijiang_eat_06: -1513996283
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,327 @@
+fileFormatVersion: 2
+guid: 115faa61c0f10e74e8145f47d0811f65
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6193816294874693729
+    second: nairat_escape_0
+  - first:
+      213: 3867010981981391851
+    second: nairat_escape_1
+  - first:
+      213: 2863676164025647286
+    second: nairat_escape_2
+  - first:
+      213: -1922659040583374055
+    second: nairat_escape_3
+  - first:
+      213: -3098389850655395848
+    second: nairat_escape_4
+  - first:
+      213: -4553187482324438695
+    second: nairat_escape_5
+  - first:
+      213: 7407010398672146887
+    second: nairat_escape_6
+  - first:
+      213: 7578576650178368689
+    second: nairat_escape_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 342
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nairat_escape_01_brace
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 472
+        width: 335
+        height: 422
+      alignment: 9
+      pivot: {x: 0.5313433, y: 0.00947867}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7383b00d914701047b08a30ffc9b4065
+      internalID: 236297910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nairat_escape_02_turn_front
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 472
+        width: 316
+        height: 413
+      alignment: 9
+      pivot: {x: 0.4778481, y: 0.00968523}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93975b63ec40b554cb8a8645a682f8a6
+      internalID: -323905123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nairat_escape_03_turn_left
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 472
+        width: 364
+        height: 420
+      alignment: 9
+      pivot: {x: 0.42307693, y: 0.00952381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 719221df837084f418feb21224fd9ae2
+      internalID: -2144205636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nairat_escape_04_push_off
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 472
+        width: 369
+        height: 420
+      alignment: 9
+      pivot: {x: 0.45799458, y: 0.00952381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52bd78c5dc601a343b3c7d0686cb688f
+      internalID: 1790292523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nairat_escape_05_run_01
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 12
+        width: 379
+        height: 415
+      alignment: 9
+      pivot: {x: 0.41952506, y: 0.00963855}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dbd0d3574a86d34d8476c48c1e666bb
+      internalID: -1930929649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nairat_escape_06_run_02
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 12
+        width: 360
+        height: 419
+      alignment: 9
+      pivot: {x: 0.39444444, y: 0.00954654}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2917fbd5f7740840a18028dbdf92edb
+      internalID: -421639577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nairat_escape_07_run_03
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 12
+        width: 364
+        height: 418
+      alignment: 9
+      pivot: {x: 0.3846154, y: 0.00956938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60f7660cf4a98fa4c96d760058a411a6
+      internalID: 428635608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nairat_escape_08_run_04
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 12
+        width: 364
+        height: 415
+      alignment: 9
+      pivot: {x: 0.37637362, y: 0.00963855}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b009e71f01b56c49a114a6522b391e8
+      internalID: 1550162797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b83d33df945ada7408ada4e25107d439
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nairat_escape_01_brace: 236297910
+      nairat_escape_02_turn_front: -323905123
+      nairat_escape_03_turn_left: -2144205636
+      nairat_escape_04_push_off: 1790292523
+      nairat_escape_05_run_01: -1930929649
+      nairat_escape_06_run_02: -421639577
+      nairat_escape_07_run_03: 428635608
+      nairat_escape_08_run_04: 1550162797
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

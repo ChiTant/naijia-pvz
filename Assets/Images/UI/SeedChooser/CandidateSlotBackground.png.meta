@@ -1,0 +1,1159 @@
+fileFormatVersion: 2
+guid: 5bacd2e9630b13f449e8a5ebdba88411
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2737072488598700585
+    second: CandidateSlotBackground_0
+  - first:
+      213: 171785539559007245
+    second: CandidateSlotBackground_1
+  - first:
+      213: -8969104428547351826
+    second: CandidateSlotBackground_2
+  - first:
+      213: 2668382354838595525
+    second: CandidateSlotBackground_3
+  - first:
+      213: 150374015061394761
+    second: CandidateSlotBackground_4
+  - first:
+      213: -7052822427973853821
+    second: CandidateSlotBackground_5
+  - first:
+      213: 8323124784169443964
+    second: CandidateSlotBackground_6
+  - first:
+      213: -153678987217813237
+    second: CandidateSlotBackground_7
+  - first:
+      213: 912554759867970569
+    second: CandidateSlotBackground_8
+  - first:
+      213: 353860431564033916
+    second: CandidateSlotBackground_9
+  - first:
+      213: -5730980988157930290
+    second: CandidateSlotBackground_10
+  - first:
+      213: -5749559010171813355
+    second: CandidateSlotBackground_11
+  - first:
+      213: -4928105301300063252
+    second: CandidateSlotBackground_12
+  - first:
+      213: -1256051905542744698
+    second: CandidateSlotBackground_13
+  - first:
+      213: -4977641717573549078
+    second: CandidateSlotBackground_14
+  - first:
+      213: -6785530021631865916
+    second: CandidateSlotBackground_15
+  - first:
+      213: -3408850824528755043
+    second: CandidateSlotBackground_16
+  - first:
+      213: 2833634691474391655
+    second: CandidateSlotBackground_17
+  - first:
+      213: -3607982343014066775
+    second: CandidateSlotBackground_18
+  - first:
+      213: 8984099385207111510
+    second: CandidateSlotBackground_19
+  - first:
+      213: -3935145766143181162
+    second: CandidateSlotBackground_20
+  - first:
+      213: -2893480041929049504
+    second: CandidateSlotBackground_21
+  - first:
+      213: 5674082158748028305
+    second: CandidateSlotBackground_22
+  - first:
+      213: 1517755052408159306
+    second: CandidateSlotBackground_23
+  - first:
+      213: 5477438999586406823
+    second: CandidateSlotBackground_24
+  - first:
+      213: -9080712116631239448
+    second: CandidateSlotBackground_25
+  - first:
+      213: -1462934408623394007
+    second: CandidateSlotBackground_26
+  - first:
+      213: -9170094860379111860
+    second: CandidateSlotBackground_27
+  - first:
+      213: -5676204259758017317
+    second: CandidateSlotBackground_28
+  - first:
+      213: 4133688755531769236
+    second: CandidateSlotBackground_29
+  - first:
+      213: -7189109476486386607
+    second: CandidateSlotBackground_30
+  - first:
+      213: 5176266380226635714
+    second: CandidateSlotBackground_31
+  - first:
+      213: -6128779214783328243
+    second: CandidateSlotBackground_32
+  - first:
+      213: -2668536170375719642
+    second: CandidateSlotBackground_33
+  - first:
+      213: -6018098200856430520
+    second: CandidateSlotBackground_34
+  - first:
+      213: -8902173544526825675
+    second: CandidateSlotBackground_35
+  - first:
+      213: -3172735342007217905
+    second: CandidateSlotBackground_36
+  - first:
+      213: -3591614295048105424
+    second: CandidateSlotBackground_37
+  - first:
+      213: -9074362508791394908
+    second: CandidateSlotBackground_38
+  - first:
+      213: 8090918719478044253
+    second: CandidateSlotBackground_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CandidateSlotBackground_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 535
+        width: 91
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd7490c217f30ad0800000000000000
+      internalID: -2737072488598700585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 535
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04a6feb90e426200800000000000000
+      internalID: 171785539559007245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_2
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 535
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea5d07ea07578380800000000000000
+      internalID: -8969104428547351826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_3
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 535
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c723113d9ff70520800000000000000
+      internalID: 2668382354838595525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_4
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 535
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9450f27be5c361200800000000000000
+      internalID: 150374015061394761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_5
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 535
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dd5b48e575f1e90800000000000000
+      internalID: -7052822427973853821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_6
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 535
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c726ba5b4eda18370800000000000000
+      internalID: 8323124784169443964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_7
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 535
+        width: 91
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01c07d76c50eddf0800000000000000
+      internalID: -153678987217813237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 401
+        width: 91
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904b50c18bb0aac00800000000000000
+      internalID: 912554759867970569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_9
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 401
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fc07b003a29e400800000000000000
+      internalID: 353860431564033916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_10
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 401
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec45452c7277770b0800000000000000
+      internalID: -5730980988157930290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_11
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 401
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512009fea867530b0800000000000000
+      internalID: -5749559010171813355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_12
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 401
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce35a44b65adb9bb0800000000000000
+      internalID: -4928105301300063252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_13
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 401
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6851cae527b919ee0800000000000000
+      internalID: -1256051905542744698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_14
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 401
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae30dd40b3ddbeab0800000000000000
+      internalID: -4977641717573549078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_15
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 401
+        width: 91
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb42e78564f4d1a0800000000000000
+      internalID: -6785530021631865916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 267
+        width: 91
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d968aa76c3451b0d0800000000000000
+      internalID: -3408850824528755043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_17
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 267
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7620e881db7135720800000000000000
+      internalID: 2833634691474391655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_18
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 267
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5d3c8cc2fddedc0800000000000000
+      internalID: -3607982343014066775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_19
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 267
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f33128aceedac70800000000000000
+      internalID: 8984099385207111510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_20
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 267
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e37a566cd8369c0800000000000000
+      internalID: -3935145766143181162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_21
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 267
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06af2207b3b48d7d0800000000000000
+      internalID: -2893480041929049504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_22
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 267
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dce8a29a36ebe40800000000000000
+      internalID: 5674082158748028305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_23
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 267
+        width: 91
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cb7d2cd26201510800000000000000
+      internalID: 1517755052408159306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 133
+        width: 91
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a10839dfb5c30c40800000000000000
+      internalID: 5477438999586406823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_25
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 133
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e40c9c0174daf180800000000000000
+      internalID: -9080712116631239448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_26
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 133
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9237e4408ec92bbe0800000000000000
+      internalID: -1462934408623394007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_27
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 133
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4eb77a4f474db080800000000000000
+      internalID: -9170094860379111860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_28
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 133
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd47090bc421a31b0800000000000000
+      internalID: -5676204259758017317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_29
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 133
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4956f7d9500dd5930800000000000000
+      internalID: 4133688755531769236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_30
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 133
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c62aa45072b3c90800000000000000
+      internalID: -7189109476486386607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_31
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 133
+        width: 91
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7a43809dac5d740800000000000000
+      internalID: 5176266380226635714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 91
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00da0c96c332faa0800000000000000
+      internalID: -6128779214783328243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_33
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 0
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6255976dd7477fad0800000000000000
+      internalID: -2668536170375719642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_34
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848f882529b6b7ca0800000000000000
+      internalID: -6018098200856430520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_35
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5373995b350257480800000000000000
+      internalID: -8902173544526825675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_36
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 0
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01155d240e28f3d0800000000000000
+      internalID: -3172735342007217905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_37
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 0
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032517de3d5082ec0800000000000000
+      internalID: -3591614295048105424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_38
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 0
+        width: 92
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adcd545063611280800000000000000
+      internalID: -9074362508791394908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CandidateSlotBackground_39
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 0
+        width: 91
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d561c0535b7b84070800000000000000
+      internalID: 8090918719478044253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CandidateSlotBackground_0: -2737072488598700585
+      CandidateSlotBackground_1: 171785539559007245
+      CandidateSlotBackground_10: -5730980988157930290
+      CandidateSlotBackground_11: -5749559010171813355
+      CandidateSlotBackground_12: -4928105301300063252
+      CandidateSlotBackground_13: -1256051905542744698
+      CandidateSlotBackground_14: -4977641717573549078
+      CandidateSlotBackground_15: -6785530021631865916
+      CandidateSlotBackground_16: -3408850824528755043
+      CandidateSlotBackground_17: 2833634691474391655
+      CandidateSlotBackground_18: -3607982343014066775
+      CandidateSlotBackground_19: 8984099385207111510
+      CandidateSlotBackground_2: -8969104428547351826
+      CandidateSlotBackground_20: -3935145766143181162
+      CandidateSlotBackground_21: -2893480041929049504
+      CandidateSlotBackground_22: 5674082158748028305
+      CandidateSlotBackground_23: 1517755052408159306
+      CandidateSlotBackground_24: 5477438999586406823
+      CandidateSlotBackground_25: -9080712116631239448
+      CandidateSlotBackground_26: -1462934408623394007
+      CandidateSlotBackground_27: -9170094860379111860
+      CandidateSlotBackground_28: -5676204259758017317
+      CandidateSlotBackground_29: 4133688755531769236
+      CandidateSlotBackground_3: 2668382354838595525
+      CandidateSlotBackground_30: -7189109476486386607
+      CandidateSlotBackground_31: 5176266380226635714
+      CandidateSlotBackground_32: -6128779214783328243
+      CandidateSlotBackground_33: -2668536170375719642
+      CandidateSlotBackground_34: -6018098200856430520
+      CandidateSlotBackground_35: -8902173544526825675
+      CandidateSlotBackground_36: -3172735342007217905
+      CandidateSlotBackground_37: -3591614295048105424
+      CandidateSlotBackground_38: -9074362508791394908
+      CandidateSlotBackground_39: 8090918719478044253
+      CandidateSlotBackground_4: 150374015061394761
+      CandidateSlotBackground_5: -7052822427973853821
+      CandidateSlotBackground_6: 8323124784169443964
+      CandidateSlotBackground_7: -153678987217813237
+      CandidateSlotBackground_8: 912554759867970569
+      CandidateSlotBackground_9: 353860431564033916
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

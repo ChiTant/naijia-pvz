@@ -1,0 +1,295 @@
+fileFormatVersion: 2
+guid: 473321a1ae8c38b4cbf951be4f1a45e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2199914949319776408
+    second: PeaBulletYellow_0
+  - first:
+      213: 7165708974023030449
+    second: PeaBulletYellow_1
+  - first:
+      213: 6625389895749141173
+    second: PeaBulletYellow_2
+  - first:
+      213: -5932083222046785954
+    second: PeaBulletYellow_3
+  - first:
+      213: -7422170943076479458
+    second: PeaBulletYellow_4
+  - first:
+      213: -3900928239448125503
+    second: PeaBulletYellow_5
+  - first:
+      213: -811137690112666583
+    second: PeaBulletYellow_6
+  - first:
+      213: -5835028439930727141
+    second: PeaBulletYellow_7
+  - first:
+      213: -6216106324116977981
+    second: PeaBulletYellow_8
+  - first:
+      213: 2721922626855768922
+    second: PeaBulletYellow_9
+  - first:
+      213: 3869756861828621157
+    second: PeaBulletYellow_10
+  - first:
+      213: -4399730197603532334
+    second: PeaBulletYellow_11
+  - first:
+      213: 4112749853121067804
+    second: PeaBulletYellow_12
+  - first:
+      213: 3517167084584281089
+    second: PeaBulletYellow_13
+  - first:
+      213: -4425836941666584426
+    second: PeaBulletYellow_14
+  - first:
+      213: 1082413373371442566
+    second: PeaBulletYellow_15
+  - first:
+      213: 769132855114624402
+    second: PeaBulletYellow_16
+  - first:
+      213: 7287569103463531356
+    second: PeaBulletYellow_17
+  - first:
+      213: 801716360177584453
+    second: PeaBulletYellow_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 2625
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PeaBulletYellow
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 103
+        width: 1050
+        height: 1050
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 525, y: -0}
+        - {x: 523.8759, y: -34.336647}
+        - {x: 520.50854, y: -68.52625}
+        - {x: 514.91223, y: -102.42242}
+        - {x: 507.11105, y: -135.88}
+        - {x: 497.1383, y: -168.7557}
+        - {x: 485.03674, y: -200.90881}
+        - {x: 470.8582, y: -232.20158}
+        - {x: 454.66333, y: -262.5}
+        - {x: 436.52155, y: -291.67438}
+        - {x: 416.5105, y: -319.59976}
+        - {x: 394.71588, y: -346.1566}
+        - {x: 371.23105, y: -371.23105}
+        - {x: 346.15656, y: -394.7159}
+        - {x: 319.59973, y: -416.51053}
+        - {x: 291.67435, y: -436.52158}
+        - {x: 262.49997, y: -454.66336}
+        - {x: 232.20155, y: -470.8582}
+        - {x: 200.9088, y: -485.03674}
+        - {x: 168.75572, y: -497.1383}
+        - {x: 135.88002, y: -507.11105}
+        - {x: 102.42237, y: -514.9123}
+        - {x: 68.526215, y: -520.50854}
+        - {x: 34.336613, y: -523.8759}
+        - {x: -0.00002294848, y: -525}
+        - {x: -34.336662, y: -523.8759}
+        - {x: -68.52626, y: -520.50854}
+        - {x: -102.42242, y: -514.91223}
+        - {x: -135.88007, y: -507.11105}
+        - {x: -168.75577, y: -497.1383}
+        - {x: -200.90884, y: -485.03674}
+        - {x: -232.20154, y: -470.8582}
+        - {x: -262.50003, y: -454.66333}
+        - {x: -291.67444, y: -436.5215}
+        - {x: -319.59976, y: -416.5105}
+        - {x: -346.15662, y: -394.71585}
+        - {x: -371.23105, y: -371.23105}
+        - {x: -394.71594, y: -346.15652}
+        - {x: -416.5105, y: -319.59976}
+        - {x: -436.52158, y: -291.67435}
+        - {x: -454.66333, y: -262.50003}
+        - {x: -470.8582, y: -232.20154}
+        - {x: -485.0368, y: -200.90872}
+        - {x: -497.13834, y: -168.7557}
+        - {x: -507.11108, y: -135.87993}
+        - {x: -514.9123, y: -102.42241}
+        - {x: -520.50854, y: -68.52619}
+        - {x: -523.8759, y: -34.336655}
+        - {x: -525, y: 0.00004589696}
+        - {x: -523.8759, y: 34.336742}
+        - {x: -520.50854, y: 68.52628}
+        - {x: -514.91223, y: 102.42251}
+        - {x: -507.11105, y: 135.88002}
+        - {x: -497.1383, y: 168.75578}
+        - {x: -485.03674, y: 200.9088}
+        - {x: -470.85815, y: 232.20161}
+        - {x: -454.66327, y: 262.5001}
+        - {x: -436.5215, y: 291.6744}
+        - {x: -416.51044, y: 319.59985}
+        - {x: -394.71588, y: 346.1566}
+        - {x: -371.231, y: 371.2311}
+        - {x: -346.15656, y: 394.7159}
+        - {x: -319.5998, y: 416.51047}
+        - {x: -291.67426, y: 436.52164}
+        - {x: -262.49994, y: 454.66336}
+        - {x: -232.20157, y: 470.8582}
+        - {x: -200.90865, y: 485.03683}
+        - {x: -168.75562, y: 497.13834}
+        - {x: -135.87996, y: 507.11108}
+        - {x: -102.422455, y: 514.91223}
+        - {x: -68.52611, y: 520.50854}
+        - {x: -34.336567, y: 523.8759}
+        - {x: 0.0000062605623, y: 525}
+        - {x: 34.33683, y: 523.8759}
+        - {x: 68.52637, y: 520.50854}
+        - {x: 102.42247, y: 514.91223}
+        - {x: 135.87999, y: 507.11105}
+        - {x: 168.75586, y: 497.13828}
+        - {x: 200.90889, y: 485.0367}
+        - {x: 232.20158, y: 470.85815}
+        - {x: 262.49994, y: 454.66336}
+        - {x: 291.67447, y: 436.52148}
+        - {x: 319.59982, y: 416.51047}
+        - {x: 346.15656, y: 394.7159}
+        - {x: 371.23117, y: 371.23093}
+        - {x: 394.71597, y: 346.1565}
+        - {x: 416.51053, y: 319.59973}
+        - {x: 436.52155, y: 291.6744}
+        - {x: 454.66342, y: 262.49988}
+        - {x: 470.85822, y: 232.20149}
+        - {x: 485.03677, y: 200.9088}
+        - {x: 497.13837, y: 168.75554}
+        - {x: 507.11108, y: 135.87988}
+        - {x: 514.9123, y: 102.42237}
+        - {x: 520.50854, y: 68.52627}
+        - {x: 523.8759, y: 34.33648}
+      physicsShape: []
+      tessellationDetail: 1
+      bones: []
+      spriteID: 5fb7ea21f78248c499266c8133d5647e
+      internalID: 1173962320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9cb6a71479bbbac4eb590dfa10095771
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PeaBulletYellow: 1173962320
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

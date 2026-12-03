@@ -1,0 +1,296 @@
+fileFormatVersion: 2
+guid: 752419fa21e313b4a99cd9a8635861fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -299957884092935417
+    second: naijiang_headwear_0
+  - first:
+      213: -4056168748105402649
+    second: naijiang_headwear_1
+  - first:
+      213: 8407006905952522038
+    second: naijiang_headwear_2
+  - first:
+      213: 830280975588742400
+    second: naijiang_headwear_3
+  - first:
+      213: -799647779775430989
+    second: naijiang_headwear_4
+  - first:
+      213: -560615449544301687
+    second: naijiang_headwear_5
+  - first:
+      213: 8096809187175357179
+    second: naijiang_headwear_6
+  - first:
+      213: -8574637712328158658
+    second: naijiang_headwear_7
+  - first:
+      213: -6421657850752445688
+    second: naijiang_headwear_8
+  - first:
+      213: -6995197031768706204
+    second: naijiang_headwear_9
+  - first:
+      213: 7898090982215621880
+    second: naijiang_headwear_10
+  - first:
+      213: 5341246165404254788
+    second: naijiang_headwear_11
+  - first:
+      213: 7762806683072588993
+    second: naijiang_headwear_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 220
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cone_intact
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 544
+        width: 407
+        height: 440
+      alignment: 9
+      pivot: {x: 0.49140048, y: 0.13863637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 913ba9f7f3e37244cb0c4e4dbc776e6f
+      internalID: -1962278787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cone_damaged
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 544
+        width: 414
+        height: 404
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1509901}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c07bede2dba190a4688d92cf2cd1425c
+      internalID: -204457235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cone_broken
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 544
+        width: 419
+        height: 366
+      alignment: 9
+      pivot: {x: 0.50358, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47e421ecc1b4a77409b26daf964f0e4f
+      internalID: 1802427649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bucket_intact
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 43
+        width: 415
+        height: 434
+      alignment: 9
+      pivot: {x: 0.41686746, y: 0.35714287}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58da0151e71ad404ba4a48f1c43c7bb7
+      internalID: 1371957108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bucket_damaged
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 42
+        width: 415
+        height: 435
+      alignment: 9
+      pivot: {x: 0.41445783, y: 0.3586207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7d6f40dc3d8e0a46938e8bbbbfa435c
+      internalID: 23113386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bucket_broken
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 43
+        width: 414
+        height: 430
+      alignment: 9
+      pivot: {x: 0.41545895, y: 0.33255813}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5249e0cd79e95647aee6d9e7106d04d
+      internalID: 98436643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9bdacb6249a39c741a430e0c5badb4d4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bucket_broken: 98436643
+      bucket_damaged: 23113386
+      bucket_intact: 1371957108
+      cone_broken: 1802427649
+      cone_damaged: -204457235
+      cone_intact: -1962278787
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

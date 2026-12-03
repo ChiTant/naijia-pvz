@@ -1,0 +1,326 @@
+fileFormatVersion: 2
+guid: c661104ef20a4824daf52afeede308c2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2855032923728429
+    second: LaneGuardDog_0
+  - first:
+      213: 4573514322799107060
+    second: LaneGuardDog_1
+  - first:
+      213: -3452570139827050730
+    second: LaneGuardDog_2
+  - first:
+      213: 8638303487714198582
+    second: LaneGuardDog_3
+  - first:
+      213: 4900146358366334300
+    second: LaneGuardDog_4
+  - first:
+      213: -1269602204356373337
+    second: LaneGuardDog_5
+  - first:
+      213: -7933010063431865823
+    second: LaneGuardDog_6
+  - first:
+      213: -1940850803307740007
+    second: LaneGuardDog_7
+  - first:
+      213: -2396745857242478881
+    second: LaneGuardDog_8
+  - first:
+      213: 8175188735595422615
+    second: LaneGuardDog_9
+  - first:
+      213: -7437518374246255069
+    second: LaneGuardDog_10
+  - first:
+      213: -6958245264929246324
+    second: LaneGuardDog_11
+  - first:
+      213: 4317217163485462343
+    second: LaneGuardDog_12
+  - first:
+      213: 4023178201284644754
+    second: LaneGuardDog_13
+  - first:
+      213: 2616927961062143872
+    second: LaneGuardDog_14
+  - first:
+      213: 916334479021915986
+    second: LaneGuardDog_15
+  - first:
+      213: -6066353733779970160
+    second: LaneGuardDog_16
+  - first:
+      213: 4923125548688951890
+    second: LaneGuardDog_17
+  - first:
+      213: 4859409350306046216
+    second: LaneGuardDog_18
+  - first:
+      213: 9215031637691686623
+    second: LaneGuardDog_19
+  - first:
+      213: -6186998592051082354
+    second: LaneGuardDog_20
+  - first:
+      213: -8552261414224508292
+    second: LaneGuardDog_21
+  - first:
+      213: -9214253213794729163
+    second: LaneGuardDog_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 425
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dog_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 552
+        width: 461
+        height: 447
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4854586}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98cf56502f8be8744be3cee4a2352ad3
+      internalID: 2026696329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dog_1
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 559
+        width: 467
+        height: 412
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50970876}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76a3de6c237d5c4ebba32c209dcb4be
+      internalID: -1937810669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dog_2
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 626
+        width: 523
+        height: 374
+      alignment: 9
+      pivot: {x: 0.5, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74da59747b8add144ada75eeb6eefc1f
+      internalID: -89064621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dog_3
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 55
+        width: 464
+        height: 428
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50934577}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e570244ac4a7f4047afc06e48c2d648e
+      internalID: -1183405015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dog_4
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 63
+        width: 470
+        height: 414
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5072464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79195746d491b634ba146d821d10388d
+      internalID: -1939034480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dog_5
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 63
+        width: 510
+        height: 420
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cab18cc89d01ead4aab6f46333ecbedb
+      internalID: -159417028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d50b55c2c51de954e9a04f54cbbcf4bb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dog_0: 2026696329
+      Dog_1: -1937810669
+      Dog_2: -89064621
+      Dog_3: -1183405015
+      Dog_4: -1939034480
+      Dog_5: -159417028
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

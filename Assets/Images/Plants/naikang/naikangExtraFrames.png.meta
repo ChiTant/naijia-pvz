@@ -1,0 +1,551 @@
+fileFormatVersion: 2
+guid: 9f6af597d8334d845b2d2026c3cad632
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7929269849381329205
+    second: naikangExtraFrames_0
+  - first:
+      213: -8354430165990774184
+    second: naikangExtraFrames_1
+  - first:
+      213: -5833227731578636227
+    second: naikangExtraFrames_2
+  - first:
+      213: -7613489739243434537
+    second: naikangExtraFrames_3
+  - first:
+      213: 1881766965219381463
+    second: naikangExtraFrames_4
+  - first:
+      213: 3730453907237578175
+    second: naikangExtraFrames_5
+  - first:
+      213: 3984586627752956534
+    second: naikangExtraFrames_6
+  - first:
+      213: 7014720933900946162
+    second: naikangExtraFrames_7
+  - first:
+      213: -8541884896770514370
+    second: naikangExtraFrames_8
+  - first:
+      213: 8864534310394761070
+    second: naikangExtraFrames_9
+  - first:
+      213: 3171765786562006857
+    second: naikangExtraFrames_10
+  - first:
+      213: 80438168269588649
+    second: naikangExtraFrames_11
+  - first:
+      213: -3036565072742227608
+    second: naikangExtraFrames_12
+  - first:
+      213: 2638563517453752233
+    second: naikangExtraFrames_13
+  - first:
+      213: -6210251759217888212
+    second: naikangExtraFrames_14
+  - first:
+      213: 7541814115505380724
+    second: naikangExtraFrames_15
+  - first:
+      213: -1905581298392577051
+    second: naikangExtraFrames_16
+  - first:
+      213: -7839334361827215668
+    second: naikangExtraFrames_17
+  - first:
+      213: -7863148708351395437
+    second: naikangExtraFrames_18
+  - first:
+      213: 1862483108597334533
+    second: naikangExtraFrames_19
+  - first:
+      213: 1876596982915411877
+    second: naikangExtraFrames_20
+  - first:
+      213: -5297717256581621102
+    second: naikangExtraFrames_21
+  - first:
+      213: -3079596551531075423
+    second: naikangExtraFrames_22
+  - first:
+      213: 4253916387645192762
+    second: naikangExtraFrames_23
+  - first:
+      213: 7133394978994227488
+    second: naikangExtraFrames_24
+  - first:
+      213: -2239251054765231900
+    second: naikangExtraFrames_25
+  - first:
+      213: -3388455061472523771
+    second: naikangExtraFrames_26
+  - first:
+      213: -5384372101443779638
+    second: naikangExtraFrames_27
+  - first:
+      213: 7232461101028712503
+    second: naikangExtraFrames_28
+  - first:
+      213: 4525649872410545005
+    second: naikangExtraFrames_29
+  - first:
+      213: 2562243894629589992
+    second: naikangExtraFrames_30
+  - first:
+      213: 725820213617601232
+    second: naikangExtraFrames_31
+  - first:
+      213: -4369476302579359994
+    second: naikangExtraFrames_32
+  - first:
+      213: 633103447571248449
+    second: naikangExtraFrames_33
+  - first:
+      213: 1934779793562757399
+    second: naikangExtraFrames_34
+  - first:
+      213: -4136657839861576320
+    second: naikangExtraFrames_35
+  - first:
+      213: 8917607157483152958
+    second: naikangExtraFrames_36
+  - first:
+      213: 6404065780690031564
+    second: naikangExtraFrames_37
+  - first:
+      213: -269139210849227483
+    second: naikangExtraFrames_38
+  - first:
+      213: -1605514398405295739
+    second: naikangExtraFrames_39
+  - first:
+      213: 5594962184585019497
+    second: naikangExtraFrames_40
+  - first:
+      213: -2937026623733279346
+    second: naikangExtraFrames_41
+  - first:
+      213: 3841700986745311452
+    second: naikangExtraFrames_42
+  - first:
+      213: 990064848237859372
+    second: naikangExtraFrames_43
+  - first:
+      213: 4722739153864861320
+    second: naikangExtraFrames_44
+  - first:
+      213: 409928610330274262
+    second: naikangExtraFrames_45
+  - first:
+      213: -3655898912286666701
+    second: naikangExtraFrames_46
+  - first:
+      213: 1979196758468798607
+    second: naikangExtraFrames_47
+  - first:
+      213: -4092036652826023537
+    second: naikangExtraFrames_48
+  - first:
+      213: -7792601506270002153
+    second: naikangExtraFrames_49
+  - first:
+      213: 9022786813257651177
+    second: naikangExtraFrames_50
+  - first:
+      213: -8743017650987010183
+    second: naikangExtraFrames_51
+  - first:
+      213: 4434667713958341588
+    second: naikangExtraFrames_52
+  - first:
+      213: -6792644296035068385
+    second: naikangExtraFrames_53
+  - first:
+      213: 6182981886579654975
+    second: naikangExtraFrames_54
+  - first:
+      213: 7317158616694239932
+    second: naikangExtraFrames_55
+  - first:
+      213: 2031999281877447029
+    second: naikangExtraFrames_56
+  - first:
+      213: 2570321591701218179
+    second: naikangExtraFrames_57
+  - first:
+      213: -3003250841471869131
+    second: naikangExtraFrames_58
+  - first:
+      213: 3744808927826319335
+    second: naikangExtraFrames_59
+  - first:
+      213: -2353188964885374019
+    second: naikangExtraFrames_60
+  - first:
+      213: -9118240360882256660
+    second: naikangExtraFrames_61
+  - first:
+      213: -9126952386450211536
+    second: naikangExtraFrames_62
+  - first:
+      213: 5321346526834187849
+    second: naikangExtraFrames_63
+  - first:
+      213: -823226133022884010
+    second: naikangExtraFrames_64
+  - first:
+      213: -772916962757351786
+    second: naikangExtraFrames_65
+  - first:
+      213: 7794363576181687822
+    second: naikangExtraFrames_66
+  - first:
+      213: -3236283773366233049
+    second: naikangExtraFrames_67
+  - first:
+      213: 4068934686443804563
+    second: naikangExtraFrames_68
+  - first:
+      213: -6665979227427899402
+    second: naikangExtraFrames_69
+  - first:
+      213: -557225415549379670
+    second: naikangExtraFrames_70
+  - first:
+      213: -2630119827943179342
+    second: naikangExtraFrames_71
+  - first:
+      213: 4239701269533255145
+    second: naikangExtraFrames_72
+  - first:
+      213: 4463466739308525773
+    second: naikangExtraFrames_73
+  - first:
+      213: -8995018658640279300
+    second: naikangExtraFrames_74
+  - first:
+      213: -7550610689628843842
+    second: naikangExtraFrames_75
+  - first:
+      213: -3868310129118323505
+    second: naikangExtraFrames_76
+  - first:
+      213: -5338960715122683599
+    second: naikangExtraFrames_77
+  - first:
+      213: -7801444541199949628
+    second: naikangExtraFrames_78
+  - first:
+      213: 7996495078477104929
+    second: naikangExtraFrames_79
+  - first:
+      213: 7487101845027613229
+    second: naikangExtraFrames_80
+  - first:
+      213: 6180421533165947338
+    second: naikangExtraFrames_81
+  - first:
+      213: -1471800428194155584
+    second: naikangExtraFrames_82
+  - first:
+      213: -2362882210816002742
+    second: naikangExtraFrames_83
+  - first:
+      213: 2072748246123213962
+    second: naikangExtraFrames_84
+  - first:
+      213: -3965166046979912519
+    second: naikangExtraFrames_85
+  - first:
+      213: 523344784913709718
+    second: naikangExtraFrames_86
+  - first:
+      213: 2172810611111504303
+    second: naikangExtraFrames_87
+  - first:
+      213: -3623663954886713918
+    second: naikangExtraFrames_88
+  - first:
+      213: -6404467989700041575
+    second: naikangExtraFrames_89
+  - first:
+      213: 1031191862604689765
+    second: naikangExtraFrames_90
+  - first:
+      213: 4283801001092797717
+    second: naikangExtraFrames_91
+  - first:
+      213: -4608767829683972606
+    second: naikangExtraFrames_92
+  - first:
+      213: 8088147894982019450
+    second: naikangExtraFrames_93
+  - first:
+      213: 105462819745016999
+    second: naikangExtraFrames_94
+  - first:
+      213: -8149641094972052249
+    second: naikangExtraFrames_95
+  - first:
+      213: -7987862209128273751
+    second: naikangExtraFrames_96
+  - first:
+      213: 6126089552354102620
+    second: naikangExtraFrames_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.38990825, y: 0.020891365}
+  spritePixelsToUnits: 487.21
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: naikang_aim_01
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 524
+        width: 384
+        height: 496
+      alignment: 9
+      pivot: {x: 0.473776, y: 0.028931463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 636c6458cbe49984fa395dc5af5e687b
+      internalID: 885091403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naikang_aim_02
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 524
+        width: 384
+        height: 496
+      alignment: 9
+      pivot: {x: 0.473776, y: 0.028931463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85f54e36e516a60489c9c1e13876746c
+      internalID: 404439421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naikang_aim_03
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 524
+        width: 384
+        height: 496
+      alignment: 9
+      pivot: {x: 0.473776, y: 0.028931463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86df55fdba13afa44aaf53ade54c50bc
+      internalID: 336365977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naikang_aim_04
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 12
+        width: 384
+        height: 496
+      alignment: 9
+      pivot: {x: 0.473776, y: 0.028931463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75633b32db96a6546bf201708388a0bc
+      internalID: -1586209552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naikang_aim_05
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 12
+        width: 384
+        height: 496
+      alignment: 9
+      pivot: {x: 0.473776, y: 0.028931463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 453a86bf6573e704391ba59bf5324305
+      internalID: 1169623290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: naikang_aim_06
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 12
+        width: 384
+        height: 496
+      alignment: 9
+      pivot: {x: 0.473776, y: 0.028931463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7491022425a4d004f979a99761965558
+      internalID: 1569226164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0a160dfe810080545a3620eef91dd870
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      naikang_aim_01: 885091403
+      naikang_aim_02: 404439421
+      naikang_aim_03: 336365977
+      naikang_aim_04: -1586209552
+      naikang_aim_05: 1169623290
+      naikang_aim_06: 1569226164
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

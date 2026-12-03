@@ -1,0 +1,300 @@
+fileFormatVersion: 2
+guid: 00a36a7cb1cbe7d468ab00c47947df0f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7098674930772820760
+    second: PlantBlindBox_0
+  - first:
+      213: -180550462648880733
+    second: PlantBlindBox_1
+  - first:
+      213: 8511922143014467766
+    second: PlantBlindBox_2
+  - first:
+      213: 6913097516363155840
+    second: PlantBlindBox_3
+  - first:
+      213: -1363812749819615484
+    second: PlantBlindBox_4
+  - first:
+      213: 3345659317522190699
+    second: PlantBlindBox_5
+  - first:
+      213: -4004536994825515043
+    second: PlantBlindBox_6
+  - first:
+      213: -3398829638643922350
+    second: PlantBlindBox_7
+  - first:
+      213: -6898659086607309066
+    second: PlantBlindBox_8
+  - first:
+      213: -7941733364913795350
+    second: PlantBlindBox_9
+  - first:
+      213: -9223317067778537698
+    second: PlantBlindBox_10
+  - first:
+      213: 3553659077361240103
+    second: PlantBlindBox_11
+  - first:
+      213: 6410239501478960018
+    second: PlantBlindBox_12
+  - first:
+      213: 1358715305962672119
+    second: PlantBlindBox_13
+  - first:
+      213: -8371396083561845521
+    second: PlantBlindBox_14
+  - first:
+      213: -1258319372023682904
+    second: PlantBlindBox_15
+  - first:
+      213: 3405834443788007286
+    second: PlantBlindBox_16
+  - first:
+      213: 3182372081005547180
+    second: PlantBlindBox_17
+  - first:
+      213: 3291361752454623669
+    second: PlantBlindBox_18
+  - first:
+      213: -2134809604104205660
+    second: PlantBlindBox_19
+  - first:
+      213: 3162191608178576270
+    second: PlantBlindBox_20
+  - first:
+      213: 3949018036919985936
+    second: PlantBlindBox_21
+  - first:
+      213: -8236221720284547169
+    second: PlantBlindBox_22
+  - first:
+      213: -8900552619059736218
+    second: PlantBlindBox_23
+  - first:
+      213: -8285559198975095540
+    second: PlantBlindBox_24
+  - first:
+      213: -6194235563057090017
+    second: PlantBlindBox_25
+  - first:
+      213: 5480418356607826478
+    second: PlantBlindBox_26
+  - first:
+      213: 636215964855361000
+    second: PlantBlindBox_27
+  - first:
+      213: -2287783451446837153
+    second: PlantBlindBox_28
+  - first:
+      213: -7034958542370437528
+    second: PlantBlindBox_29
+  - first:
+      213: -913604372083613198
+    second: PlantBlindBox_30
+  - first:
+      213: -8186186284956202213
+    second: PlantBlindBox_31
+  - first:
+      213: 1997095223984294487
+    second: PlantBlindBox_32
+  - first:
+      213: -1649933362977312344
+    second: PlantBlindBox_33
+  - first:
+      213: 6390741482547875751
+    second: PlantBlindBox_34
+  - first:
+      213: 1783134145496401495
+    second: PlantBlindBox_35
+  - first:
+      213: -291646233217071913
+    second: PlantBlindBox_36
+  - first:
+      213: -5330556404780131755
+    second: PlantBlindBox_37
+  - first:
+      213: 5664677822877904922
+    second: PlantBlindBox_38
+  - first:
+      213: -585832716106336255
+    second: PlantBlindBox_39
+  - first:
+      213: -4160129477769108821
+    second: PlantBlindBox_40
+  - first:
+      213: 3011961015160931814
+    second: PlantBlindBox_41
+  - first:
+      213: -3315856864843869100
+    second: PlantBlindBox_42
+  - first:
+      213: 260795582127903568
+    second: PlantBlindBox_43
+  - first:
+      213: -3234026514920301983
+    second: PlantBlindBox_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlindBoxBody
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 128
+        width: 1220
+        height: 736
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0061dad05f54c04a879ecd97ba97d56
+      internalID: -927731433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlindBoxLid
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 864
+        width: 1220
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1279951a41635248ae0374d2ea38cbc
+      internalID: -1829208661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a206a62bdf545e34f944ab64159f26f4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlindBoxBody: -927731433
+      BlindBoxLid: -1829208661
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
